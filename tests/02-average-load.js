@@ -20,6 +20,8 @@ export const options = {
     ...defaultThresholds,
     "http_req_duration{name:POST /api/pizza}": ["p(95)<300"],
     "http_req_duration{name:POST /api/users/token/login}": ["p(95)<300"],
+    "http_req_duration{name:POST /api/ratings}": ["p(95)<200"],
+    "http_req_duration{name:GET /}": ["p(99)<100"],
   },
 };
 
